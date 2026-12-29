@@ -27,7 +27,7 @@ export function Contact() {
         id="contact-title"
         eyebrow="07 / contact"
         title="Let's talk"
-        description="I'm interested in DevOps, cloud and platform engineering roles. Email is the quickest way to reach me."
+        description="I'm open to roles across software and technology. Email is the quickest way to reach me."
       />
 
       <div className="card overflow-hidden">

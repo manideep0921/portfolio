@@ -9,7 +9,7 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 const title = `${profile.name} | ${profile.title}`;
 const description =
-  "DevOps Intern with hands-on experience in CI/CD automation, Linux infrastructure, Docker, and deployment reliability. Portfolio of pipelines, release automation, and server tooling.";
+  "Portfolio of Manideep Pabbisetty, a Computer Science (Data Science) student: web applications, release automation and server tooling.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description,
   applicationName: `${profile.name} Portfolio`,
   authors: [{ name: profile.name, url: profile.linkedin }],
-  keywords: ["DevOps", "Cloud Engineer", "CI/CD", "GitHub Actions", "Docker", "Linux", "Nginx", "Hyderabad"],
+  keywords: ["Software", "Cloud", "Computer Science", "CI/CD", "GitHub Actions", "Docker", "Linux", "Nginx", "Hyderabad"],
   alternates: { canonical: "/" },
   openGraph: { type: "website", url: "/", title, description, siteName: profile.name, locale: "en_IN" },
   twitter: { card: "summary_large_image", title, description },

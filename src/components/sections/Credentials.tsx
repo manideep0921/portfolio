@@ -53,7 +53,7 @@ export function Credentials() {
             </div>
             <div className="text-right font-mono text-sm text-muted">
               <p>{education.period}</p>
-              <p className="mt-1">GPA {education.gpa}</p>
+              <p className="mt-1">CGPA {education.gpa}</p>
             </div>
           </div>
         </Reveal>

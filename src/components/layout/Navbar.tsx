@@ -55,7 +55,7 @@ export function Navbar({ resumeAvailable }: { resumeAvailable: boolean }) {
             MP
           </span>
           <span className="hidden text-muted sm:inline">
-            manideep<span className="text-subtle">@</span>devops
+            manideep<span className="text-subtle">@</span>portfolio
           </span>
           <span className="sr-only">home</span>
         </a>

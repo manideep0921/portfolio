@@ -8,18 +8,18 @@ export const SITE_URL =
 
 export const profile = {
   name: "Manideep Pabbisetty",
-  title: "DevOps & Cloud Engineer",
+  title: "Computer Science Student · Software & Cloud",
   tagline:
-    "Building reliable deployments, automated infrastructure, and scalable CI/CD workflows.",
+    "Building software and running it reliably, from code to production.",
   intro:
-    "DevOps Intern with hands-on experience in CI/CD automation, Linux infrastructure, containerization, deployment reliability, and cloud technologies.",
+    "Final-year Computer Science (Data Science) student with internship experience in building and testing web applications, automating software releases and running them on Linux servers.",
   location: "Hyderabad, Telangana, India",
   email: "Manideep.work21@gmail.com",
   github: "https://github.com/manideep0921",
   linkedin: "https://www.linkedin.com/in/pabbisettymanideep",
   /** Public path of the resume PDF. Place the PDF in public/resume/. */
-  resumePath: "/resume/Manideep_Pabbisetty_DevOps_Cloud_Resume.pdf",
-  resumeFile: "Manideep_Pabbisetty_DevOps_Cloud_Resume.pdf",
+  resumePath: "/resume/Manideep_Pabbisetty_Resume.pdf",
+  resumeFile: "Manideep_Pabbisetty_Resume.pdf",
 } as const;
 
 export const navItems = [
@@ -39,13 +39,13 @@ export const about = {
     "Outside of work I build Docker-based stacks with security checks in the pipeline, and I'm broadening into cloud infrastructure on AWS, Terraform, and Kubernetes. Those areas are working knowledge rather than production experience, and I label them that way on this site.",
   ],
   objective:
-    "To grow into a DevOps / Cloud / Platform Engineering role where I can design reliable delivery pipelines, automate infrastructure with Infrastructure as Code, and make deployments boring, repeatable, and safe.",
+    "To join a team where I can build useful software, solve practical problems reliably and keep learning.",
   focus: [
     "CI/CD automation",
     "Linux administration",
     "Deployment reliability",
     "Cloud infrastructure",
-    "Platform engineering",
+    "Web applications",
     "Infrastructure as Code",
   ],
 } as const;
@@ -107,7 +107,7 @@ export const education = {
   place: "Hyderabad",
   degree: "B.Tech Computer Science Engineering – Data Science",
   period: "2023–2027 (Expected)",
-  gpa: "8.25/10",
+  gpa: "8.37/10",
 } as const;
 
 export type CredentialKind = "certification" | "research" | "award" | "leadership";

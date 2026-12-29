@@ -1,4 +1,4 @@
-# Manideep Pabbisetty – DevOps & Cloud Engineering Portfolio
+# Manideep Pabbisetty – Portfolio
 
 Next.js (App Router) · React · TypeScript · Tailwind CSS v4 · Framer Motion · Lucide.
 
