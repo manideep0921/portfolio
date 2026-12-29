@@ -119,7 +119,7 @@ export function Projects() {
         id="projects-title"
         eyebrow="03 / projects"
         title="Featured projects"
-        description="Pipelines, deployment systems and server tooling. Each card expands to show features and an architecture diagram."
+        description="Web applications, automation and server tools. Each card expands to show features and an architecture diagram."
       />
 
       <div role="group" aria-label="Filter projects by technology" className="mb-8 flex flex-wrap gap-2">

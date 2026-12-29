@@ -14,7 +14,7 @@ export function Architecture() {
       <SectionHeading
         id="architecture-title"
         eyebrow="05 / architecture"
-        title="How I design delivery systems"
+        title="How my projects work"
         description="Interactive diagrams of the systems behind my projects. Solid boxes are components I built or operated; dashed boxes are illustrative context."
       />
 

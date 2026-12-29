@@ -8,7 +8,7 @@ export const SITE_URL =
 
 export const profile = {
   name: "Manideep Pabbisetty",
-  title: "Computer Science Student · Software & Cloud",
+  title: "Computer Science Student · Data Science",
   tagline:
     "Building software and running it reliably, from code to production.",
   intro:
@@ -34,19 +34,19 @@ export const navItems = [
 
 export const about = {
   paragraphs: [
-    "I'm a final-year B.Tech Computer Science (Data Science) student and a DevOps Intern at Lagran Software Solutions in Hyderabad. My work centres on the path code takes from a git push to a running production service: CI/CD pipelines, deployment automation, and the Linux servers that host them.",
-    "Day to day that means GitHub Actions workflows and self-hosted runners, versioned release directories with symlink switching, health-checked deployments with automated rollback, Nginx and PM2 on Ubuntu, and TLS certificates managed with Certbot.",
-    "Outside of work I build Docker-based stacks with security checks in the pipeline, and I'm broadening into cloud infrastructure on AWS, Terraform, and Kubernetes. Those areas are working knowledge rather than production experience, and I label them that way on this site.",
+    "I'm a final-year B.Tech Computer Science (Data Science) student at Woxsen University, Hyderabad. I like taking a problem from an idea to something that works and keeps working.",
+    "At Lagran Software Solutions I built and tested web applications with Django and PostgreSQL, automated how software is tested and released, and looked after the Linux servers it runs on.",
+    "I'm open to different kinds of roles and happy to learn what a team needs. Where something is only working knowledge, I label it that way on this site.",
   ],
   objective:
     "To join a team where I can build useful software, solve practical problems reliably and keep learning.",
   focus: [
-    "CI/CD automation",
-    "Linux administration",
-    "Deployment reliability",
-    "Cloud infrastructure",
+    "Software development",
     "Web applications",
-    "Infrastructure as Code",
+    "Data and databases",
+    "Automation",
+    "Cloud and Linux",
+    "Problem solving",
   ],
 } as const;
 
@@ -56,6 +56,10 @@ export const experience = {
   period: "September 2026 – Present",
   location: "Hyderabad, India",
   responsibilities: [
+    {
+      title: "Django REST + PostgreSQL",
+      body: "Built and tested Django REST Framework applications with Neon PostgreSQL.",
+    },
     {
       title: "CI/CD pipelines",
       body: "Implemented GitHub Actions CI/CD pipelines to automate application builds and deployments.",
@@ -83,10 +87,6 @@ export const experience = {
     {
       title: "Process management",
       body: "Managed Node.js application processes using PM2.",
-    },
-    {
-      title: "Django REST + PostgreSQL",
-      body: "Built and tested Django REST Framework applications with Neon PostgreSQL.",
     },
   ],
   stack: [

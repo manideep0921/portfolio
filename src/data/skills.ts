@@ -45,18 +45,22 @@ const b = (name: string) => ({ name, level: "basic" as const });
 
 export const skillGroups: ReadonlyArray<SkillGroup> = [
   {
-    id: "cicd",
-    title: "CI/CD & Automation",
-    icon: "workflow",
-    skills: [
-      h("GitHub Actions"),
-      h("Self-hosted runners"),
-      h("GitHub Container Registry"),
-      h("CI/CD pipelines"),
-      h("Deployment automation"),
-      h("Versioned releases"),
-      h("Automated rollback"),
-    ],
+    id: "programming",
+    title: "Programming",
+    icon: "code",
+    skills: [h("Python"), h("SQL"), h("JavaScript"), h("Node.js"), b("Go")],
+  },
+  {
+    id: "web",
+    title: "Web & Databases",
+    icon: "code",
+    skills: [h("Django"), h("Django REST Framework"), h("PostgreSQL")],
+  },
+  {
+    id: "tools",
+    title: "Tools",
+    icon: "wrench",
+    skills: [h("Git"), h("GitHub"), h("Pytest"), h("Postman")],
   },
   {
     id: "cloud",
@@ -75,6 +79,20 @@ export const skillGroups: ReadonlyArray<SkillGroup> = [
     title: "Containers & Orchestration",
     icon: "container",
     skills: [h("Docker"), h("Docker Compose"), w("Kubernetes (kind)")],
+  },
+  {
+    id: "cicd",
+    title: "CI/CD & Automation",
+    icon: "workflow",
+    skills: [
+      h("GitHub Actions"),
+      h("Self-hosted runners"),
+      h("GitHub Container Registry"),
+      h("CI/CD pipelines"),
+      h("Deployment automation"),
+      h("Versioned releases"),
+      h("Automated rollback"),
+    ],
   },
   {
     id: "linux",
@@ -111,17 +129,5 @@ export const skillGroups: ReadonlyArray<SkillGroup> = [
       w("Prometheus"),
       w("Grafana"),
     ],
-  },
-  {
-    id: "programming",
-    title: "Programming",
-    icon: "code",
-    skills: [h("Python"), h("SQL"), h("JavaScript"), h("Node.js"), b("Go")],
-  },
-  {
-    id: "tools",
-    title: "Tools",
-    icon: "wrench",
-    skills: [h("Git"), h("GitHub"), h("Pytest"), h("Postman")],
   },
 ];

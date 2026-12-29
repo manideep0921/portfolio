@@ -5,13 +5,13 @@ import { Box, GitBranch, Globe, Play, Rocket, Server, User } from "lucide-react"
 import type { LucideIcon } from "lucide-react";
 
 const steps: ReadonlyArray<{ icon: LucideIcon; label: string; cmd: string; out: string }> = [
-  { icon: User, label: "Developer", cmd: "git push origin main", out: "branch updated" },
-  { icon: GitBranch, label: "GitHub", cmd: "workflow triggered", out: "push event received" },
-  { icon: Play, label: "GitHub Actions", cmd: "lint · test · build", out: "checks passed" },
-  { icon: Box, label: "Docker", cmd: "docker build", out: "image built" },
-  { icon: Server, label: "Server", cmd: "ssh + rsync → releases/", out: "release uploaded" },
-  { icon: Globe, label: "Nginx", cmd: "health check → switch", out: "traffic switched" },
-  { icon: Rocket, label: "Production", cmd: "serving over HTTPS", out: "release live" },
+  { icon: User, label: "Problem", cmd: "understand the need", out: "goal clear" },
+  { icon: GitBranch, label: "Plan", cmd: "break it into steps", out: "plan ready" },
+  { icon: Box, label: "Build", cmd: "write the code", out: "feature built" },
+  { icon: Play, label: "Test", cmd: "run the tests", out: "checks passed" },
+  { icon: Server, label: "Review", cmd: "fix and improve", out: "reviewed" },
+  { icon: Globe, label: "Release", cmd: "ship it", out: "released" },
+  { icon: Rocket, label: "Learn", cmd: "check how it runs", out: "next idea" },
 ];
 
 export function PipelineViz() {
@@ -41,7 +41,7 @@ export function PipelineViz() {
   const done = step >= steps.length - 1;
 
   return (
-    <div className="card overflow-hidden" aria-label="Illustrative deployment pipeline">
+    <div className="card overflow-hidden" aria-label="Illustrative way of working">
       <div className="flex items-center justify-between border-b border-line px-4 py-3">
         <div className="flex items-center gap-2 font-mono text-xs text-muted">
           <span className="flex gap-1.5" aria-hidden>
@@ -49,7 +49,7 @@ export function PipelineViz() {
             <span className="h-2.5 w-2.5 rounded-full bg-line-strong" />
             <span className="h-2.5 w-2.5 rounded-full bg-line-strong" />
           </span>
-          <span className="ml-2">deploy.pipeline</span>
+          <span className="ml-2">how.i.work</span>
         </div>
         <span className="flex items-center gap-2 font-mono text-[11px] text-subtle">
           <span className={`h-1.5 w-1.5 rounded-full bg-accent ${done ? "" : "pulse-dot"}`} aria-hidden />
@@ -99,7 +99,7 @@ export function PipelineViz() {
         })}
       </ol>
       <p className="border-t border-line px-4 py-2.5 font-mono text-[11px] text-subtle">
-        Illustrative reference pipeline, not live telemetry.
+        An illustration of how I approach a project.
       </p>
     </div>
   );

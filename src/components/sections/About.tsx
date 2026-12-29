@@ -1,18 +1,18 @@
-import { about, education, experience, profile } from "@/data/profile";
+import { about, education, profile } from "@/data/profile";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function About() {
   const rows: ReadonlyArray<[string, string]> = [
     ["name", profile.name],
-    ["role", `${experience.role} @ ${experience.company}`],
+    ["status", "Final-year student, open to roles"],
     ["location", profile.location],
     ["education", `B.Tech CSE (Data Science), ${education.school}`],
-    ["focus", "CI/CD · Linux · Containers · Cloud"],
+    ["focus", "Software · Data · Automation · Cloud"],
   ];
   return (
     <section id="about" aria-labelledby="about-title" className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
-      <SectionHeading id="about-title" eyebrow="01 / about" title="Engineering the path from commit to production" />
+      <SectionHeading id="about-title" eyebrow="01 / about" title="Building things that work, and keep working" />
       <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr]">
         <Reveal>
           <div className="space-y-5 text-base leading-relaxed text-muted">
